@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="191.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javafx_act.SimpleCalculatorController">
+   <children>
+      <HBox prefHeight="132.0" prefWidth="560.0">
+         <children>
+            <VBox alignment="BOTTOM_CENTER" prefHeight="100.0" prefWidth="140.0">
+               <children>
+                  <Label alignment="CENTER" prefWidth="2150.0" text="1st Number" textAlignment="CENTER" />
+                  <TextField fx:id="tfNumber1" />
+               </children>
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </VBox>
+            <VBox alignment="BOTTOM_CENTER" prefHeight="200.0" prefWidth="150.0">
+               <children>
+                  <ComboBox fx:id="cbOperations" prefWidth="150.0" />
+               </children>
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </VBox>
+            <VBox alignment="BOTTOM_CENTER" prefHeight="200.0" prefWidth="150.0">
+               <children>
+                  <Label text="2nd Number" />
+                  <TextField fx:id="tfNumber2" />
+               </children>
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </VBox>
+            <VBox alignment="BOTTOM_CENTER" prefHeight="200.0" prefWidth="150.0">
+               <children>
+                  <Label text="Result" />
+                  <Label fx:id="lbResult" alignment="CENTER" prefHeight="24.0" prefWidth="150.0" text="0" textAlignment="CENTER" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <VBox alignment="CENTER" prefHeight="127.0" prefWidth="560.0">
+         <children>
+            <Button fx:id="btnCompute" mnemonicParsing="false" onAction="#onClickCalculate" text="Complete Result" />
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>

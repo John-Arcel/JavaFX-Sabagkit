@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="5.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javafx_act.PizzaOrderSystemController">
+   <VBox alignment="CENTER" prefHeight="0.0" prefWidth="100.0">
+      <children>
+
+          <Label prefHeight="17.0" prefWidth="200.0" text="Size" />
+          <ChoiceBox fx:id="pizzaSizeChoice" minWidth="-Infinity" prefHeight="25.0" prefWidth="200.0">
+    </ChoiceBox>
+      </children>
+      <opaqueInsets>
+         <Insets bottom="10.0" />
+      </opaqueInsets>
+   </VBox>
+   <VBox alignment="CENTER" prefHeight="0.0" prefWidth="100.0">
+      <children>
+          <Label prefHeight="17.0" prefWidth="200.0" text="Toppings" />
+          <ChoiceBox fx:id="pizzaToppingChoice" prefHeight="25.0" prefWidth="200.0">
+    </ChoiceBox>
+      </children>
+      <padding>
+         <Insets bottom="10.0" />
+      </padding>
+      <opaqueInsets>
+         <Insets bottom="10.0" />
+      </opaqueInsets>
+   </VBox>
+   <VBox alignment="CENTER" nodeOrientation="LEFT_TO_RIGHT" prefHeight="0.0" prefWidth="100.0">
+      <children>
+          <Label prefHeight="17.0" prefWidth="200.0" text="Extra Cheese" />
+          <ChoiceBox fx:id="extraCheeseChoice" prefHeight="25.0" prefWidth="200.0">
+            <VBox.margin>
+               <Insets />
+            </VBox.margin></ChoiceBox>
+      </children>
+      <padding>
+         <Insets bottom="30.0" />
+      </padding>
+   </VBox>
+
+    <Button fx:id="calculateButton" onAction="#onClickCalculate" text="Calculate Total" />
+    <Label fx:id="totalLabel" text="0" />
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+
+</VBox>
